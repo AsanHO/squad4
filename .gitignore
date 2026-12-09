@@ -1,0 +1,49 @@
+# ---------------------------------------------
+# Unreal Engine 생성물 (에디터/빌드 시 자동 생성)
+# ---------------------------------------------
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+
+# 플러그인 생성물
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# 개인 작업 폴더 (팀원별 실험용)
+Content/Developers/
+Content/Collections/
+
+# ---------------------------------------------
+# IDE / 프로젝트 파일 (Generate Project Files로 재생성)
+# ---------------------------------------------
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.vcxproj*
+*.xcodeproj
+*.xcworkspace
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------------------------------------------
+# 패키징 결과물
+# ---------------------------------------------
+*.pak
+*.ucas
+*.utoc
+Packaged/
+Releases/
+
+# ---------------------------------------------
+# OS
+# ---------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
